@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f5f7ff;
+  padding-bottom:60px;
+}
+
+/* Header */
+.header{
+  background:#2563EB;
+  padding:15px 30px;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+
+.logo{
+  font-size:24px;
+  font-weight:600;
+}
+
+.back-btn{
+  background:white;
+  color:#2563EB;
+  padding:8px 14px;
+  text-decoration:none;
+  font-weight:500;
+  border-radius:6px;
+  transition:.3s;
+}
+
+.back-btn:hover{
+  background:#1E3A8A;
+  color:white;
+}
+
+/* Detail Box */
+.detail-container{
+  width:65%;
+  margin:50px auto;
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.1);
+  animation:fadeIn .8s ease;
+}
+
+/* Title */
+.detail-container h1{
+  font-size:32px;
+  margin-bottom:10px;
+  color:#1E3A8A;
+}
+
+/* Meta Info */
+#meta{
+  color:#505a73;
+  opacity:.9;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+/* Full Blog Description */
+.desc{
+  line-height:1.8;
+  font-size:16px;
+  color:#333;
+  white-space:pre-line;
+}
+
+/* Fade animation */
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .detail-container{width:90%; padding:25px;}
+  .detail-container h1{font-size:26px;}
+}

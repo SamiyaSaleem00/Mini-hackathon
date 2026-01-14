@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="dash-header">
+    <h2>Blogify Dashboard</h2>
+    <button class="logout-btn" id="logout-btn">Logout</button>
+  </header>
+
+  <!-- MAIN -->
+  <div class="dashboard-container">
+
+    <!-- LEFT: ADD BLOG -->
+    <div class="add-blog">
+      <h3>Add New Blog</h3>
+
+      <input type="text" id="text" placeholder="Blog Title">
+      <textarea  id="description" placeholder="Write your blog here..."></textarea>
+
+      <button  id="publishBtn" class="publish-btn">Publish Blog</button>
+    </div>
+
+    <!-- RIGHT: MY BLOGS -->
+    <div class="my-blogs">
+      <h3>My Blogs</h3>
+      
+  <div id="blogsContainer">
+    
+  </div>
+
+      <!-- Blog Card -->
+      <div class="blog-card">
+        <h4>Blog Title</h4>
+        <p>Short blog description...</p>
+        <div class="card-actions">
+          <button class="edit-btn">Edit</button>
+          <button class="delete-btn">Delete</button>
+        </div>
+      </div>
+
+      <!-- Duplicate cards later via JS -->
+
+    </div>
+
+  </div>
+
+<script type="module" src="./js/auth.js"></script>
+
+<script type="module" src="./js/firebase.js"></script>
+<script type="module" src="./js/dashboard.js"></script>
+
+</body>
+</html>

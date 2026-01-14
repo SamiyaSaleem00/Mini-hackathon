@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blogging Platform</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/home.css">
+  
+</head>
+<body>
+
+  <!-- HEADER START -->
+  <header class="main-header">
+    <div class="logo">
+      <h2>Blogify</h2>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput"  placeholder="Search blogs...">
+    </div>
+
+    <nav class="nav-buttons">
+      <a href="./login.html" class="btn-outline">Login</a>
+      <a href="./signup.html" class="btn">Signup</a>
+      <!-- later: Dashboard | Logout -->
+    </nav>
+  </header>
+  <!-- HEADER END -->
+
+
+<section class="hero">
+  <h1>Welcome to Blogify</h1>
+  <p>Read Inspiring Stories, Thoughts & Knowledge</p>
+</section>
+
+<h2 class="section-heading">Latest Blogs</h2>
+
+<div id="blogsContainer" class="blogs-grid"></div>
+
+
+
+<script type="module" src="./js/home.js"></script>
+  <script type="module" src="./js/firebase.js"></script>
+<script type="module" src="./js/auth.js"></script>
+
+
+</body>
+</html>
